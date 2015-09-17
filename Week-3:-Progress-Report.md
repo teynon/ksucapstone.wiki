@@ -26,13 +26,14 @@ Current Tasks:
 
 ## Aaron Yerman
 Completed Tasks:
-* 9/7/15: Task 1
-* 9/10/15: Task 2
-* 9/10/15: Etc
+* 9/7/15: Task 1: Set up MySql database on remote server so that we could populate it with data and access it and set up users for admin and user permissions
+* 9/10/15: Task 2: Help import data of taxi trips to remote database and add connection string into config file so we could connect to it via the back-end
+* 9/10/15: Task 3: Added functionality for the UI to be able to select multiple areas and delete all areas on the map
 
 Current Tasks:
-* Doing stuff
-* Plan to do other stuff
+* I'm planning to add queries to the Business Logic Layer of the back-end to our application to be able to get different sets of data based on user needs
+* I'm also planning on making sure there are validations against the time frames that we are using to query the database so we don't get an overwhelming amount of data displayed on the map at one time.
+* Along with the last task I will be assisting the creation of a "scrubber" to display 1 hour of results on a time and display data about these results then move to the next hour until done, then repeat from the beginning. This will make the map more useful to view trip data over an hour increment so there isn't just a giant green blob that shows all trips that have been queries for some large amount of time
 
 ## Patrick Collins
 Completed Tasks:
