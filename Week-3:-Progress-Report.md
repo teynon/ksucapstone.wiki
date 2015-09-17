@@ -13,3 +13,43 @@ Current Tasks:
 * Removing single markers from map when receiving a right click event
 * Adding markers to an array, so they can be accessed easily
 * Implement polygon markers and marker resizing by mouse drag events
+
+## Thomas Eynon
+Completed Tasks:
+* 9/7/15: Task 1
+* 9/10/15: Task 2
+* 9/10/15: Etc
+
+Current Tasks:
+* Doing stuff
+* Plan to do other stuff
+
+## Aaron Yerman
+Completed Tasks:
+* 9/7/15: Task 1
+* 9/10/15: Task 2
+* 9/10/15: Etc
+
+Current Tasks:
+* Doing stuff
+* Plan to do other stuff
+
+## Patrick Collins
+Completed Tasks:
+* 9/7/15: Task 1
+* 9/10/15: Task 2
+* 9/10/15: Etc
+
+Current Tasks:
+* Doing stuff
+* Plan to do other stuff
+
+## Patrick Hoerrle
+Completed Tasks:
+* 9/7/15: Task 1
+* 9/10/15: Task 2
+* 9/10/15: Etc
+
+Current Tasks:
+* Doing stuff
+* Plan to do other stuff
