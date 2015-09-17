@@ -16,13 +16,17 @@ Current Tasks:
 
 ## Thomas Eynon
 Completed Tasks:
-* 9/7/15: Task 1
-* 9/10/15: Task 2
-* 9/10/15: Etc
+* 9/3/15: Set up GitHub Project, Added Sample MVC Application
+* 9/4/15: Set up MVC
+* 9/7/15: Installed latest JSON.net and added custom JSON Controller response, fixed Github ignore list, Set up Entity Framework Code First
+* 9/10/15: Created basic data model and set up the Entity Framework Migrations.
+* 9/11/15: Added map scrolling toggle, localized leaflet files
+* 9/12/15: Built basic query for click selection, Added jQuery UI + date time picker plugin, implemented a custom Javascript class for controlling the map, implemented some JS functions for determining a new latitude given a current position and distance
+* 9/14/15: UI improvements
 
 Current Tasks:
-* Doing stuff
-* Plan to do other stuff
+* Assisting team members
+* Refactoring code
 
 ## Aaron Yerman
 Completed Tasks:
