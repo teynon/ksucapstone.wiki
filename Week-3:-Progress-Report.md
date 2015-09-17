@@ -47,10 +47,10 @@ Current Tasks:
 
 ## Patrick Hoerrle
 Completed Tasks:
-* 9/7/15: Task 1
-* 9/10/15: Task 2
-* 9/10/15: Etc
+* 9/7/15: Create Wiki
+* 9/10/15: Catch up on learning about tools that are being used
 
 Current Tasks:
-* Doing stuff
-* Plan to do other stuff
+* Continue learning tools/languages for the project, get full understanding
+* Creation of User Manual, work on the Wiki/About page
+* Build a report that will use latitude and longitude to populate a scatter plot to show where taxi pickups are most frequent
