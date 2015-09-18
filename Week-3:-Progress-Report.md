@@ -41,13 +41,10 @@ Current Tasks:
 
 ## Patrick Collins
 Completed Tasks:
-* 9/7/15: Task 1
-* 9/10/15: Task 2
-* 9/10/15: Etc
-
-Current Tasks:
-* Doing stuff
-* Plan to do other stuff
+* Setup development environment
+* design UI drafts in photoshop
+* Creation of report display
+* Setup google drive for documentation resources
 
 ## Patrick Hoerrle
 Completed Tasks:
