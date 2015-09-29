@@ -16,10 +16,11 @@ Current Tasks:
 
 ## Aaron Yerman
 Completed Tasks:
-* 
+* Filter Selection Area based on whether the user wants to see the pickups in an area or the dropoffs in an area or all of the pickups and all of the dropoffs in the area.
+* Server side validation on the time so that it will tell the user that they have entered a start time thats after an end time.
 
 Current Tasks:
-* 
+* Add an advanced query option to find all entries that picked up in one location and dropped off in another.
 
 ## Patrick Collins
 Completed Tasks:
