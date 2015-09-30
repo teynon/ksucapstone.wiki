@@ -9,10 +9,14 @@ Current Tasks:
 
 ## Thomas Eynon
 Completed Tasks:
-* 
+* Playback Scrolling
+* Added Query Controller
+* Breaking up large queries
+* Leaflet draw-drag libraries
+* Side By Side Setup
 
 Current Tasks:
-* 
+* Drill Down - View specific taxis and/or drivers activities over timespan.
 
 ## Aaron Yerman
 Completed Tasks:
