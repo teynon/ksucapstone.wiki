@@ -2,10 +2,14 @@
 
 ## Evun Dunnell
 Completed Tasks:
-* 
+* 9/21/15: Added functionality to remove leaflet rectangle and result points inside of rectangle on right click events
+* 9/21/15: Added database querying using leaflet draw rectangle
+* 9/22/15: Changed map to recenter when the report expands from the right side of the screen 
+* 9/28/15: Fixed removal of leaflet square and leaflet draw rectangle on right click for side by side map view
+* 9/28/15: Removed edit and remove options from drawControl
 
 Current Tasks:
-* 
+* Add database querying for other leaflet draw shapes such as polygon and circle
 
 ## Thomas Eynon
 Completed Tasks:
