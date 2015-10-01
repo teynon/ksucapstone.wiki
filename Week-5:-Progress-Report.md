@@ -35,7 +35,8 @@ Current Tasks:
 
 ## Patrick Hoerrle
 Completed Tasks:
-* 
+* Create basic doughnut graph that will eventually report desired data(pickups, dropoffs, both) for each neighborhood
 
 Current Tasks:
-* 
+* Continue implementing graph, refine it, create other ways to report
+* Validate time from datepicker
