@@ -32,10 +32,11 @@ Current Tasks:
 
 ## Patrick Collins
 Completed Tasks:
-* 
+* created bar graphs to display sample data
 
 Current Tasks:
-* 
+* identify new graphs and design them as needed
+*implement mobile css 
 
 ## Patrick Hoerrle
 Completed Tasks:
