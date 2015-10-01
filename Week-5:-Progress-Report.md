@@ -36,7 +36,7 @@ Completed Tasks:
 
 Current Tasks:
 * identify new graphs and design them as needed
-*implement mobile css 
+* implement mobile css 
 
 ## Patrick Hoerrle
 Completed Tasks:
