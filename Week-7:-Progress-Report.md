@@ -6,9 +6,13 @@ Completed Tasks:
 Current Tasks:
 
 ## Thomas Eynon
-Completed Tasks:
+Completed Tasks: 
+- Implemented spatial database queries
+- Javascript Presentation
+- Tried not to do too much
 
 Current Tasks:
+- Support team
 
 ## Aaron Yerman
 Completed Tasks:
