@@ -20,9 +20,12 @@ Completed Tasks:
 Current Tasks:
 
 ## Patrick Collins
-Completed Tasks:
+Completed Tasks: 
+-Build Sample Graphs
 
-Current Tasks:
+Current Tasks: 
+-Build More Sample Graphs
+-Integrate Data from queries into reports
 
 ## Patrick Hoerrle
 Completed Tasks:
