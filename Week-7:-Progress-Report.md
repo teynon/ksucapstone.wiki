@@ -16,9 +16,10 @@ Current Tasks:
 
 ## Aaron Yerman
 Completed Tasks:
-
+ - Added "Trip" selection mode to map
 Current Tasks:
-
+ - add "Trip" selection mode to side by side map
+ - add "Trip" selection mode for polygon
 ## Patrick Collins
 Completed Tasks: 
 - Build Sample Graphs
