@@ -37,6 +37,10 @@ Current Tasks:
 - Integrate Data from queries into reports
 
 ## Patrick Hoerrle
-Completed Tasks:
+Completed Tasks: 
+- Create Basic About page to explain features
+- Basic Donut graph
 
 Current Tasks:
+- Continue working on about Page/Manual
+- Continue working on graphs for reports
