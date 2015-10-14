@@ -2,8 +2,13 @@
 
 ## Evun Dunnell
 Completed Tasks:
+- Removed marker and polyline from the Leaflet.draw menu using Javascript
+- Built Ruby acceptance test framework
+- Added an acceptance test
 
 Current Tasks:
+- Build the circle query
+- Create a sample working graph
 
 ## Thomas Eynon
 Completed Tasks: 
