@@ -38,5 +38,8 @@ Current Tasks:
 
 ## Patrick Hoerrle
 Completed Tasks: 
+* Created User Manual
+* Re-did about page to match new UI
 
 Current Tasks:
+* set up a basic database driven content fetching system for the documentation
