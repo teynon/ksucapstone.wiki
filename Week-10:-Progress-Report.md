@@ -2,8 +2,16 @@
 
 ## Evun Dunnell
 Completed Tasks:
+* Added circle query for single view and side by side map view
+* Added data representation to the graphs
+* Added ability to dynamically create graphs
+* Synced data representation between map and graph
+* Added Average Speed per query and number of trips per query graphs 
+* Bug fixing
 
 Current Tasks:
+* Add more graphs
+* Improve the appearance of our graphs and data representation UI
 
 ## Thomas Eynon
 Completed Tasks: 
