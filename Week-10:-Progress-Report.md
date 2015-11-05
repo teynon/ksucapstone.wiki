@@ -33,8 +33,12 @@ Current Tasks:
 
 ## Patrick Collins
 Completed Tasks: 
+* Create Line Graph function
+* Report Maintenance
 
 Current Tasks: 
+* Create new reports
+* Modify existing reports to support new functionalities from rest of project
 
 ## Patrick Hoerrle
 Completed Tasks: 
