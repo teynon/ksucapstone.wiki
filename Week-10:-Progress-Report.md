@@ -14,9 +14,9 @@ Current Tasks:
 * Improve the appearance of our graphs and data representation UI
 
 ## Thomas Eynon
-Completed Tasks: 
+Completed Tasks: Work on tutorial mode
 
-Current Tasks:
+Current Tasks: Reports
 
 ## Aaron Yerman
 Completed Tasks:
