@@ -14,10 +14,15 @@ Current Tasks: Reports
 
 ## Aaron Yerman
 Completed Tasks:
-* 
+* no duplicate reports
+* queries update all reports
+* reports div wont get bigger then map just scroll
+* created average speed graph
+* created list to make graphs generic
 
 Current Tasks: 
-* 
+* create graphs
+* documentation
 
 ## Patrick Collins
 Completed Tasks: 
