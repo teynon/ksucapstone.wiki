@@ -1,10 +1,14 @@
-# Week 10: Progress Report
+# Week 12: Progress Report
 
 ## Evun Dunnell
 Completed Tasks:
-* 
+* Added button for graph selection dropdown
+* Added a clear all graphs button
+* Added Average Speed Per Driver graph
+
 Current Tasks:
-* 
+* Add graphs
+* Documentation
 
 ## Thomas Eynon
 Completed Tasks: 
