@@ -43,7 +43,8 @@ Current Tasks:
 
 ## Patrick Hoerrle
 Completed Tasks: 
-*
+* Created new report
+* Reworked about page to match new features
 
 Current Tasks:
-* 
+* Documentation
