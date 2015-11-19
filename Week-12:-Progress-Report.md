@@ -12,9 +12,12 @@ Current Tasks:
 
 ## Thomas Eynon
 Completed Tasks: 
-*
+* Saved Map Queries
+* Advise and Assist
 
 Current Tasks: Reports
+* Advise and Assist
+* Maps & Documentation
 
 ## Aaron Yerman
 Completed Tasks:
