@@ -34,10 +34,12 @@ Current Tasks:
 
 ## Patrick Collins
 Completed Tasks: 
-* 
+* create new graphs
+* implement filter functions
 
 Current Tasks: 
-* 
+* create more graphs
+* attempt multi-series and line graphs
 
 ## Patrick Hoerrle
 Completed Tasks: 
