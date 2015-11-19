@@ -14,6 +14,7 @@ Current Tasks:
 Completed Tasks: 
 * Saved Map Queries
 * Advise and Assist
+* Tutorial now only displays first time
 
 Current Tasks: Reports
 * Advise and Assist
