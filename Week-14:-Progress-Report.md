@@ -22,6 +22,7 @@ Current Tasks:
 ## Aaron Yerman
 Completed Tasks:
 * 
+
 Current Tasks: 
 * 
 
@@ -35,5 +36,6 @@ Current Tasks:
 ## Patrick Hoerrle
 Completed Tasks: 
 * 
+
 Current Tasks:
 * 
