@@ -24,11 +24,14 @@ Completed Tasks:
 * 
 Current Tasks: 
 * 
+
 ## Patrick Collins
 Completed Tasks: 
 * 
+
 Current Tasks: 
 * 
+
 ## Patrick Hoerrle
 Completed Tasks: 
 * 
