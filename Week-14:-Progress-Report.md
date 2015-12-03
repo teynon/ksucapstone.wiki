@@ -32,14 +32,17 @@ Current Tasks:
 
 ## Patrick Collins
 Completed Tasks: 
-* 
+* Report Tweaks
+* Documentation
 
 Current Tasks: 
-* 
+* More Report Tweaks
+* More Documentation
 
 ## Patrick Hoerrle
 Completed Tasks: 
-* 
+* Create Layout for Documentation on the Webpage
+* Documentation
 
 Current Tasks:
-* 
+* Documentation
