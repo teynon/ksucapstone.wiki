@@ -2,10 +2,11 @@
 
 ## Evun Dunnell
 Completed Tasks:
-* 
+* Updated tutorial mode
 
 Current Tasks:
-* 
+* Testing
+* Documentation
 
 ## Thomas Eynon
 Completed Tasks: 
