@@ -21,10 +21,12 @@ Current Tasks:
 
 ## Aaron Yerman
 Completed Tasks:
-* 
+* Chart Testing
+* Documentation Template
+* Functional Req.
 
 Current Tasks: 
-* 
+* Functional Implementation
 
 ## Patrick Collins
 Completed Tasks: 
