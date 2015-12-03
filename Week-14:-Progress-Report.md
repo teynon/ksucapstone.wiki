@@ -3,6 +3,7 @@
 ## Evun Dunnell
 Completed Tasks:
 * Updated tutorial mode
+* Test planning
 
 Current Tasks:
 * Testing
